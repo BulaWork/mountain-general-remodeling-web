@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mountain General Remodeling | Remodeling, Home Care & Snow Removal in Vail, CO</title>
+<meta name="description" content="Mountain General Remodeling LLC — residential and commercial remodeling, repairs & turnovers, luxury home care, snow removal, professional cleaning and staffing crews across Eagle, Summit, Pitkin and Garfield counties, Colorado. One call. One vendor. One invoice.">
+<meta property="og:title" content="Mountain General Remodeling — Vail, Colorado">
+<meta property="og:description" content="Remodeling, repairs, home care, snow removal, cleaning and crews. One call. One vendor. One invoice. (970) 980-6077">
+<meta property="og:image" content="truck.jpg">
+<link rel="icon" href="favicon.png">
+<style>
+@font-face{font-family:"Barlow Condensed";font-weight:600;font-style:normal;font-display:swap;src:url(fonts/barlow-condensed-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:800;font-style:normal;font-display:swap;src:url(fonts/barlow-condensed-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:800;font-style:italic;font-display:swap;src:url(fonts/barlow-condensed-latin-800-italic.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:600 700;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format("woff2")}
+:root{--lime:#C6F02A;--ink:#111311;--yellow:#FED30A;--paper:#F4F5F0;--muted:#5b5f57;--line:#dfe2d8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+a{color:inherit}
+.h{font-family:"Barlow Condensed",sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.01em;line-height:.95}
+.it{font-style:italic}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:var(--ink);color:#fff}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{text-decoration:none;line-height:1}
+.logo small{display:block;font-family:"Barlow Condensed";font-weight:600;letter-spacing:.42em;font-size:11px;color:var(--lime)}
+.logo b{font-family:"Barlow Condensed";font-weight:800;font-style:italic;font-size:22px;text-transform:uppercase}
+.links{display:flex;gap:22px;font-size:14px;font-weight:600}
+.links a{text-decoration:none;opacity:.85}.links a:hover{opacity:1;color:var(--lime)}
+.navcta{background:var(--yellow);color:var(--ink);padding:10px 16px;border-radius:6px;font-weight:700;text-decoration:none;font-size:14px;white-space:nowrap}
+@media(max-width:860px){.links{display:none}}
+/* hero */
+.hero{background:var(--lime);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:center;padding-top:56px;padding-bottom:120px}
+.kicker{font-family:"Barlow Condensed";font-weight:600;letter-spacing:.5em;font-size:18px}
+.hero h1{font-size:clamp(56px,8vw,104px);font-style:italic;margin:8px 0 10px}
+.sub{font-family:"Barlow Condensed";font-weight:600;letter-spacing:.35em;font-size:16px}
+.hero p.lead{font-size:18px;max-width:520px;margin:22px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 20px;border-radius:8px;font-weight:700;text-decoration:none;font-size:15px;border:2px solid var(--ink)}
+.btn.dark{background:var(--ink);color:#fff}
+.btn.light{background:transparent}
+.btn.wa{background:#1fa855;border-color:#1fa855;color:#fff}
+.hero img{width:100%;border-radius:14px;box-shadow:0 24px 50px rgba(0,0,0,.28)}
+.ridge{position:absolute;left:0;right:0;bottom:-1px;height:90px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-bottom:100px}}
+/* band */
+.band{background:var(--ink);color:#fff;padding:36px 0 44px;border-bottom:6px solid var(--yellow)}
+.band .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center}
+.band h2{font-size:clamp(40px,5.4vw,68px);font-style:italic}
+.band h2 span{color:var(--lime)}
+.band p{font-size:18px;color:#d8dbd2}
+@media(max-width:860px){.band .wrap{grid-template-columns:1fr}}
+/* sections */
+section{padding:84px 0}
+.eyebrow{font-family:"Barlow Condensed";font-weight:800;letter-spacing:.32em;font-size:15px;color:var(--muted);text-transform:uppercase}
+.title{font-size:clamp(38px,4.6vw,58px);margin:8px 0 14px}
+.intro{max-width:720px;color:var(--muted);font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px}
+.ic{width:52px;height:52px;border-radius:12px;background:var(--lime);display:grid;place-items:center;margin-bottom:16px}
+.ic svg{width:28px;height:28px;stroke:var(--ink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-family:"Barlow Condensed";font-weight:800;font-size:26px;text-transform:uppercase;margin-bottom:6px}
+.card p{color:var(--muted);font-size:15px;margin-bottom:12px}
+.card ul{list-style:none;font-size:14px}
+.card li{padding:5px 0 5px 20px;position:relative;border-top:1px solid #eef0ea}
+.card li:before{content:"";position:absolute;left:2px;top:12px;width:8px;height:8px;background:var(--lime);border:1.5px solid var(--ink);border-radius:2px}
+/* who */
+.who{background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{border:2px solid var(--ink);border-radius:999px;padding:9px 18px;font-weight:600;font-size:15px}
+/* hire */
+.hire{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+@media(max-width:860px){.hire{grid-template-columns:1fr}}
+.hcard{border:2px solid var(--ink);border-radius:14px;padding:26px;background:#fff}
+.hcard .num{font-family:"Barlow Condensed";font-weight:800;font-size:44px;color:var(--lime);-webkit-text-stroke:1.5px var(--ink)}
+.hcard h3{font-family:"Barlow Condensed";font-weight:800;font-size:28px;text-transform:uppercase}
+.hcard p{color:var(--muted);font-size:15px}
+.promo{margin-top:26px;background:var(--yellow);border:2px dashed var(--ink);border-radius:14px;padding:24px 28px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}
+.promo .h{font-size:clamp(28px,3.6vw,42px);font-style:italic}
+/* owner */
+.owner{background:var(--ink);color:#fff}
+.owner .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.owner img{width:100%;border-radius:16px;border:6px solid var(--lime)}
+.owner .eyebrow{color:var(--lime)}
+.owner p{color:#d8dbd2;font-size:17px;margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0}
+.stat{border-left:4px solid var(--lime);padding-left:14px}
+.stat b{font-family:"Barlow Condensed";font-size:40px;font-weight:800;display:block;line-height:1}
+.stat span{font-size:13px;color:#b9bdb3}
+@media(max-width:860px){.owner .wrap{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr 1fr}}
+/* area */
+.counties{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
+@media(max-width:860px){.counties{grid-template-columns:1fr 1fr}}
+.county{border-top:6px solid var(--lime);padding-top:14px}
+.county h3{font-family:"Barlow Condensed";font-weight:800;font-size:30px;text-transform:uppercase}
+.county p{color:var(--muted);font-size:15px}
+/* contact */
+.contact{background:var(--lime)}
+.contact .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:48px}
+@media(max-width:860px){.contact .wrap{grid-template-columns:1fr}}
+.phone{font-family:"Barlow Condensed";font-weight:800;font-size:clamp(46px,6vw,72px);text-decoration:none;display:block;margin:10px 0 6px}
+.cbtns{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:18px 0 22px}
+.cbtns .btn{justify-content:center;padding:14px 8px}
+@media(max-width:480px){.cbtns{grid-template-columns:1fr}}
+.cinfo p{margin:6px 0;font-size:16px}
+form{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:28px;box-shadow:8px 8px 0 var(--ink)}
+form h3{font-family:"Barlow Condensed";font-weight:800;font-size:32px;text-transform:uppercase;margin-bottom:4px}
+form .note{color:var(--muted);font-size:14px;margin-bottom:16px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.row{grid-template-columns:1fr}}
+label{display:block;font-size:13px;font-weight:600;margin:10px 0 5px}
+input,select,textarea{width:100%;font:inherit;font-size:15px;padding:12px 13px;border:1.5px solid #c9ccc2;border-radius:8px;background:#fafbf7}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink);background:#fff}
+textarea{min-height:120px;resize:vertical}
+form button{margin-top:16px;width:100%;background:var(--ink);color:#fff;border:0;border-radius:8px;padding:16px;font-family:"Barlow Condensed";font-weight:800;font-size:22px;text-transform:uppercase;letter-spacing:.04em;cursor:pointer}
+form button:hover{background:#000}
+footer{background:var(--ink);color:#b9bdb3;padding:34px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer b{color:#fff}
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:#1fa855;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.fab svg{width:32px;height:32px;fill:#fff}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top"><small>MOUNTAIN</small><b>General Remodeling</b></a>
+    <div class="links">
+      <a href="#services">Services</a><a href="#who">Who We Serve</a><a href="#hire">How to Hire Us</a><a href="#about">About</a><a href="#area">Service Area</a><a href="#contact">Contact</a>
+    </div>
+    <a class="navcta" href="tel:+19709806077">(970) 980-6077</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="kicker">MOUNTAIN</div>
+      <h1 class="h">General<br>Remodeling</h1>
+      <div class="sub">RESIDENTIAL · COMMERCIAL · FULLY INSURED</div>
+      <p class="lead">Remodeling, repairs, home care, snow removal, cleaning and on-demand crews for homes, resorts and properties across Colorado's high country — handled by one team, on one invoice.</p>
+      <div class="btns">
+        <a class="btn dark" href="#contact">Request a Free Estimate</a>
+        <a class="btn light" href="tel:+19709806077">Call (970) 980-6077</a>
+      </div>
+    </div>
+    <img src="truck.jpg" alt="Mountain General Remodeling service truck in the Colorado mountains">
+  </div>
+  <svg class="ridge" viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 90 L0 55 L120 35 L210 50 L330 18 L420 40 L540 10 L640 38 L760 22 L880 45 L990 15 L1100 42 L1220 25 L1330 48 L1440 30 L1440 90Z" fill="#111311"/><path d="M330 18 L352 26 L340 27Z M540 10 L566 20 L548 21Z M990 15 L1014 25 L998 25Z" fill="#fff"/></svg>
+</header>
+
+<div class="band">
+  <div class="wrap">
+    <h2 class="h">One call. One vendor.<br><span>One invoice.</span></h2>
+    <p>From full remodels to snow removal, we keep your homes and properties fixed, cared for and ready for the next owner visit or guest arrival — year-round. Fully insured.</p>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">What we do</div>
+    <h2 class="h title">Our Services</h2>
+    <p class="intro">Everything a property needs, from a single repair to a complete remodel — interior and exterior, residential and commercial.</p>
+    <div class="grid">
+
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></div>
+        <h3>General Remodeling</h3><p>Complete interior and exterior remodels, from planning to final walkthrough.</p>
+        <ul><li>Kitchen remodeling</li><li>Bathroom remodeling</li><li>Basement finishing</li><li>Framing & finish carpentry</li><li>Commercial build-outs</li></ul></div>
+
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 4h12v5H4z"/><path d="M16 6h3v5h-8v3"/><path d="M10 14h2v7h-2z"/></svg></div>
+        <h3>Painting</h3><p>Clean, durable interior and exterior painting for homes, condos, lodges and commercial spaces.</p>
+        <ul><li>Interior walls, ceilings & trim</li><li>Exterior siding, decks & fences</li><li>Cabinet refinishing</li><li>Staining & sealing</li><li>Epoxy & specialty coatings</li></ul></div>
+
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 12h18M12 3v18"/></svg></div>
+        <h3>Drywall, Tile & Flooring</h3><p>Precise finish work that makes a space look new.</p>
+        <ul><li>Drywall install, patch & texture</li><li>Tile — floors, showers, backsplashes</li><li>Hardwood, LVP & laminate</li><li>Baseboards & trim</li><li>Demolition & haul-off</li></ul></div>
+
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg></div>
+        <h3>Repairs & Turnovers</h3><p>Fast fixes between guests and tenants so check-in never slips.</p>
+        <ul><li>Punch lists & handyman repairs</li><li>Doors, locks, fixtures & hardware</li><li>Water-damage & wall repairs</li><li>Move-in / move-out turnovers</li><li>Small jobs welcome</li></ul></div>
+
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v10H3z"/><circle cx="12" cy="14" r="3"/><path d="M14.2 16.2L17 19"/></svg></div>
+        <h3>Luxury Home Care</h3><p>We look after second homes while owners are away — with photo reports after every visit.</p>
+        <ul><li>Scheduled home-watch visits</li><li>Photo & condition reports</li><li>Pre-arrival preparation</li><li>Vendor & delivery coordination</li><li>Seasonal open & close</li></ul></div>
+
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"/></svg></div>
+        <h3>Snow Removal</h3><p>Reliable snow service all winter long, per storm or per season.</p>
+        <ul><li>Driveways & parking areas</li><li>Walkways, stairs & entries</li><li>Decks & patios</li><li>Roof snow removal</li><li>Seasonal contracts</li></ul></div>
+
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M14 3l-4 9"/><path d="M6 12h8l2 9H4z"/></svg></div>
+        <h3>Professional Cleaning</h3><p>Detailed cleaning that leaves every property guest-ready.</p>
+        <ul><li>Vacation rental turnovers</li><li>Move-in / move-out cleaning</li><li>Post-construction cleaning</li><li>Deep & recurring cleaning</li><li>Commercial spaces</li></ul></div>
+
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2 20c0-3 3-5 6-5s6 2 6 5M12 15c1-.6 2.4-1 4-1 3 0 6 2 6 5"/></svg></div>
+        <h3>Staffing Crews</h3><p>Extra hands when the season hits — by the hour, by the week or by the project.</p>
+        <ul><li>Labor for general contractors</li><li>Maintenance & housekeeping crews</li><li>Event & season-opening help</li><li>Bilingual crew leaders</li><li>Crews on demand</li></ul></div>
+
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 21V9l9-6 9 6v12"/><path d="M7 21v-6h4v6M15 12h3M15 16h3"/></svg></div>
+        <h3>Resort & Commercial Services</h3><p>A dependable maintenance vendor for hotels, lodges, resorts and HOAs.</p>
+        <ul><li>Preventive maintenance programs</li><li>Room & unit refreshes</li><li>Common-area upkeep</li><li>Off-season renovation projects</li><li>Monthly service contracts</li></ul></div>
+
+    </div>
+  </div>
+</section>
+
+<section class="who" id="who">
+  <div class="wrap">
+    <div class="eyebrow">Who we serve</div>
+    <h2 class="h title">A Trusted Vendor for the Whole Mountain</h2>
+    <p class="intro">We work as an extension of your team — one point of contact, clear communication and work done right the first time.</p>
+    <div class="chips">
+      <span class="chip">Property Managers</span><span class="chip">Homeowners & Second-Home Owners</span><span class="chip">HOAs</span><span class="chip">Hotels & Resorts</span><span class="chip">Lodges & Vacation Rentals</span><span class="chip">General Contractors</span><span class="chip">Commercial Properties</span>
+    </div>
+  </div>
+</section>
+
+<section id="hire">
+  <div class="wrap">
+    <div class="eyebrow">How to hire us</div>
+    <h2 class="h title">Flexible Ways to Work Together</h2>
+    <div class="hire">
+      <div class="hcard"><div class="num">01</div><h3>Monthly Contract</h3><p>Home care, maintenance and snow removal on a fixed monthly or seasonal plan.</p></div>
+      <div class="hcard"><div class="num">02</div><h3>Per Job</h3><p>Remodels, painting and repairs with a free estimate and one clear invoice.</p></div>
+      <div class="hcard"><div class="num">03</div><h3>Crews by the Hour</h3><p>Skilled workers per person, as needed, for as long as you need them.</p></div>
+    </div>
+    <div class="promo"><span class="h">Free Property Walkthrough</span><span>+ a free estimate on any remodel or repair. <a href="#contact"><b>Request yours today.</b></a></span></div>
+  </div>
+</section>
+
+<section class="owner" id="about">
+  <div class="wrap">
+    <img src="daniel.jpg" alt="Daniel Bula, Owner of Mountain General Remodeling">
+    <div>
+      <div class="eyebrow">About us</div>
+      <h2 class="h title">Meet the Owner — Daniel Bula</h2>
+      <p>Mountain General Remodeling was founded by Daniel Bula, a contractor with more than 15 years of experience leading construction, painting and maintenance projects and 16 years supplying skilled crews to contractors, hotels and resorts.</p>
+      <p>Daniel has served as a direct vendor on large-scale theme park projects in Orlando, Florida — including managing crews of 100+ workers — and now brings that same standard to homes, resorts and properties in the Colorado mountains.</p>
+      <div class="stats">
+        <div class="stat"><b>15+</b><span>Years as a contractor</span></div>
+        <div class="stat"><b>16</b><span>Years supplying crews</span></div>
+        <div class="stat"><b>100+</b><span>Workers led on one project</span></div>
+      </div>
+      <p><b style="color:#fff">Bilingual service — English & Spanish.</b> Fully insured, OSHA-trained, with our own truck and tools — ready year-round.</p>
+    </div>
+  </div>
+</section>
+
+<section id="area">
+  <div class="wrap">
+    <div class="eyebrow">Service area</div>
+    <h2 class="h title">Year-Round · 4 Counties</h2>
+    <div class="counties">
+      <div class="county"><h3>Eagle</h3><p>Vail · Avon · Beaver Creek · Edwards · Eagle-Vail · Minturn · Eagle · Gypsum</p></div>
+      <div class="county"><h3>Summit</h3><p>Breckenridge · Keystone · Frisco · Dillon · Silverthorne</p></div>
+      <div class="county"><h3>Pitkin</h3><p>Aspen · Snowmass · Basalt</p></div>
+      <div class="county"><h3>Garfield</h3><p>Glenwood Springs · Carbondale</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="cinfo">
+      <div class="eyebrow" style="color:#2b2e27">Contact us</div>
+      <h2 class="h title">Let's Get to Work</h2>
+      <p>Call, text or WhatsApp us — or send a request and our office will get back to you quickly.</p>
+      <a class="phone" href="tel:+19709806077">(970) 980-6077</a>
+      <div class="cbtns">
+        <a class="btn dark" href="tel:+19709806077">Call</a>
+        <a class="btn light" href="sms:+19709806077">Text</a>
+        <a class="btn wa" href="https://wa.me/19709806077?text=Hi%20Mountain%20General%20Remodeling%2C%20I%27d%20like%20a%20quote." target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+      <p><b>Email:</b> <a href="mailto:info@mountaingeneralremodeling.com">info@mountaingeneralremodeling.com</a></p>
+      <p><b>Office:</b> Vail, Colorado</p>
+      <p><b>Hours:</b> Year-round service</p>
+      <p><b>Fully insured</b> · Mountain General Remodeling LLC</p>
+    </div>
+
+    <form action="https://formsubmit.co/info@mountaingeneralremodeling.com" method="POST">
+      <h3>Request a Free Estimate</h3>
+      <p class="note">Tell us what you need. Our office will get back to you shortly.</p>
+      <input type="hidden" name="_subject" value="New website request — Mountain General Remodeling">
+      <input type="hidden" name="_template" value="table">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <div class="row">
+        <div><label for="n">Full name *</label><input id="n" name="Name" required autocomplete="name"></div>
+        <div><label for="c">Company (optional)</label><input id="c" name="Company" autocomplete="organization"></div>
+      </div>
+      <div class="row">
+        <div><label for="e">Email *</label><input id="e" type="email" name="email" required autocomplete="email"></div>
+        <div><label for="p">Phone *</label><input id="p" type="tel" name="Phone" required autocomplete="tel"></div>
+      </div>
+      <div class="row">
+        <div><label for="s">Service needed *</label>
+          <select id="s" name="Service" required>
+            <option value="">Select a service</option>
+            <option>General Remodeling</option><option>Painting</option><option>Drywall, Tile & Flooring</option><option>Repairs & Turnovers</option><option>Luxury Home Care</option><option>Snow Removal</option><option>Professional Cleaning</option><option>Staffing Crews</option><option>Resort & Commercial Services</option><option>Other / Not sure</option>
+          </select></div>
+        <div><label for="t">Town / location</label><input id="t" name="Location" placeholder="e.g. Vail, Avon, Breckenridge"></div>
+      </div>
+      <label for="m">Tell us about the job *</label>
+      <textarea id="m" name="Message" required placeholder="What needs to be done, timeline, property type..."></textarea>
+      <label for="pc">Preferred contact</label>
+      <select id="pc" name="Preferred contact"><option>Phone call</option><option>Text message</option><option>WhatsApp</option><option>Email</option></select>
+      <button type="submit">Send Request</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b>Mountain General Remodeling LLC</b> · Fully Insured · Vail, Colorado · <a href="tel:+19709806077">(970) 980-6077</a> · <a href="mailto:info@mountaingeneralremodeling.com">info@mountaingeneralremodeling.com</a></div>
+    <div>© 2026 Mountain General Remodeling LLC. One call. One vendor. One invoice.</div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/19709806077?text=Hi%20Mountain%20General%20Remodeling%2C%20I%27d%20like%20a%20quote." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg></a>
+
+</body>
+</html>
